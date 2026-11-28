@@ -15,6 +15,7 @@
 [![Runtime Dependencies: 0](https://img.shields.io/badge/runtime%20deps-0-38BDF8?style=flat-square&labelColor=0F172A)](#how-it-works)
 [![Platforms](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-64748B?style=flat-square&labelColor=0F172A)](#quick-start)
 [![MIT License](https://img.shields.io/badge/license-MIT-22C55E?style=flat-square&labelColor=0F172A)](LICENSE)
+[![Sponsor](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black&labelColor=0F172A)](https://buymeacoffee.com/yashn0303)
 
 [Quick Start](#quick-start) · [How It Works](#how-it-works) · [The 2 Skills](#the-2-skills) · [Catalog Discovery](#catalog-discovery) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md)
 
@@ -147,4 +148,5 @@ If no catalog exists yet, `/save-feature` automatically initializes `Features/CA
 - **Contributing:** See [CONTRIBUTING.md](CONTRIBUTING.md) and our [Code of Conduct](CODE_OF_CONDUCT.md).
 - **Security:** See [SECURITY.md](SECURITY.md) for secret-sanitization guarantees and vulnerability reporting.
 - **Changelog:** See [CHANGELOG.md](CHANGELOG.md) for release history.
+- **Support / Sponsor:** If this plugin saves you time and tokens, you can support its maintenance on [Buy Me a Coffee](https://buymeacoffee.com/yashn0303).
 - **License:** [MIT](LICENSE) © [Yash Nalawde](https://github.com/LazyAutomatar)
