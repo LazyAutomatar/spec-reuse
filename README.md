@@ -3,15 +3,15 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/logo-light.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/logo-dark.svg" />
-  <img src="assets/logo.svg" alt="feature-catalog-plugin logo" width="80" />
+  <img src="assets/logo.svg" alt="agy-reuse logo" width="80" />
 </picture>
 
-# feature-catalog-plugin
+# agy-reuse
 
 **Reusable Feature Catalog, Auto-Router & Blueprint Extractor Plugin for Google Antigravity**
 
-[![Version](https://img.shields.io/github/v/tag/LazyAutomatar/feature-catalog-plugin?label=version&sort=semver&style=flat-square&color=38BDF8&labelColor=0F172A)](CHANGELOG.md)
-[![GitHub Stars](https://img.shields.io/github/stars/LazyAutomatar/feature-catalog-plugin?style=flat-square&color=FACC15&labelColor=0F172A)](https://github.com/LazyAutomatar/feature-catalog-plugin/stargazers)
+[![Version](https://img.shields.io/github/v/tag/LazyAutomatar/agy-reuse?label=version&sort=semver&style=flat-square&color=38BDF8&labelColor=0F172A)](CHANGELOG.md)
+[![GitHub Stars](https://img.shields.io/github/stars/LazyAutomatar/agy-reuse?style=flat-square&color=FACC15&labelColor=0F172A)](https://github.com/LazyAutomatar/agy-reuse/stargazers)
 [![Runtime Dependencies: 0](https://img.shields.io/badge/runtime%20deps-0-38BDF8?style=flat-square&labelColor=0F172A)](#how-it-works)
 [![Platforms](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-64748B?style=flat-square&labelColor=0F172A)](#quick-start)
 [![MIT License](https://img.shields.io/badge/license-MIT-22C55E?style=flat-square&labelColor=0F172A)](LICENSE)
@@ -23,7 +23,7 @@
 
 <br />
 
-**`feature-catalog-plugin`** is a zero-dependency, stack-agnostic plugin for **Google Antigravity** (CLI `agy`, Desktop 2.0, and IDE). It stops AI agents from reinventing features you already built across your repositories—and automatically suggests saving newly built reusable components into a clean, parameterized `Features/` catalog (`SPEC.md` + sanitized `references/` + `CATALOG.md`).
+**`agy-reuse`** is a zero-dependency, stack-agnostic plugin for **Google Antigravity** (CLI `agy`, Desktop 2.0, and IDE). It stops AI agents from reinventing features you already built across your repositories—and automatically suggests saving newly built reusable components into a clean, parameterized `Features/` catalog (`SPEC.md` + sanitized `references/` + `CATALOG.md`).
 
 | Always-On Rule Cost | Runtime Dependencies | Catalog Discovery | Supported Stacks |
 | :---: | :---: | :---: | :---: |
@@ -39,16 +39,16 @@ Antigravity automatically discovers plugins placed in `~/.gemini/config/plugins/
 
 **Windows (PowerShell):**
 ```powershell
-git clone https://github.com/LazyAutomatar/feature-catalog-plugin.git "$env:USERPROFILE\.gemini\config\plugins\feature-catalog"
+git clone https://github.com/LazyAutomatar/agy-reuse.git "$env:USERPROFILE\.gemini\config\plugins\agy-reuse"
 ```
 
 **macOS / Linux:**
 ```bash
-git clone https://github.com/LazyAutomatar/feature-catalog-plugin.git ~/.gemini/config/plugins/feature-catalog
+git clone https://github.com/LazyAutomatar/agy-reuse.git ~/.gemini/config/plugins/agy-reuse
 ```
 
 > [!TIP]
-> **Activating in Desktop 2.0 / IDE:** Open **Customizations → Installed** in Antigravity, confirm `feature-catalog` is enabled, and start a **new session** so `rules/AGENTS.md` and both `/feature` and `/save-feature` skills load.
+> **Activating in Desktop 2.0 / IDE:** Open **Customizations → Installed** in Antigravity, confirm `agy-reuse` is enabled, and start a **new session** so `rules/AGENTS.md` and both `/feature` and `/save-feature` skills load.
 
 <details>
 <summary>More installation options (per-repo team sharing, custom catalog path, or ask Antigravity)</summary>
@@ -56,7 +56,7 @@ git clone https://github.com/LazyAutomatar/feature-catalog-plugin.git ~/.gemini/
 #### Per-Repository Installation (Team Sharing)
 Commit the plugin directly inside any repository's `.agents/plugins/` folder so every teammate shares the same workflow:
 ```bash
-git clone https://github.com/LazyAutomatar/feature-catalog-plugin.git .agents/plugins/feature-catalog
+git clone https://github.com/LazyAutomatar/agy-reuse.git .agents/plugins/agy-reuse
 ```
 
 #### Custom Shared Catalog Path (Optional)
@@ -73,7 +73,7 @@ export FEATURE_CATALOG_PATH="$HOME/Code/Features"
 #### Ask Antigravity Directly
 Paste this prompt into Antigravity:
 ```text
-Clone https://github.com/LazyAutomatar/feature-catalog-plugin.git to ~/.gemini/config/plugins/feature-catalog and confirm the feature-catalog plugin is enabled.
+Clone https://github.com/LazyAutomatar/agy-reuse.git to ~/.gemini/config/plugins/agy-reuse and confirm the agy-reuse plugin is enabled.
 ```
 
 </details>
@@ -84,13 +84,13 @@ When building multiple applications, teams and solo developers hit two recurring
 1. **Reinventing & Token Waste:** Agents spend dozens of turns re-designing or searching old repos for UI shells, updaters, themes, auth vaults, and release scripts you already solved.
 2. **Buried Reusable Code:** Production-tested components stay trapped inside one repository instead of becoming reusable blueprints.
 
-`feature-catalog-plugin` closes both loops automatically:
+`agy-reuse` closes both loops automatically:
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/architecture-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/architecture-light.svg" />
-    <img alt="feature-catalog-plugin 2-Way Reuse Loop" src="assets/architecture-light.svg" width="100%" />
+    <img alt="agy-reuse 2-Way Reuse Loop" src="assets/architecture-light.svg" width="100%" />
   </picture>
 </p>
 

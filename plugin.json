@@ -1,9 +1,9 @@
 {
-  "name": "feature-catalog",
+  "name": "agy-reuse",
   "author": {
     "name": "Yash Nalawde",
     "url": "https://github.com/LazyAutomatar"
   },
-  "homepage": "https://github.com/LazyAutomatar/feature-catalog-plugin",
-  "repository": "https://github.com/LazyAutomatar/feature-catalog-plugin"
+  "homepage": "https://github.com/LazyAutomatar/agy-reuse",
+  "repository": "https://github.com/LazyAutomatar/agy-reuse"
 }

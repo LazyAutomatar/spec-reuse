@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to `feature-catalog-plugin` are documented in this file.
+All notable changes to `agy-reuse` are documented in this file.
 
 ## [1.0.0] — 2026-11-28
 
