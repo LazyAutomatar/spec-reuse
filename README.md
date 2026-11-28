@@ -10,13 +10,13 @@
 
 **Reusable Feature Catalog, Auto-Router & Blueprint Extractor Plugin for Google Antigravity**
 
-[![Version](https://img.shields.io/github/v/tag/LazyAutomatar/feature-catalog-plugin?label=version&sort=semver&style=flat-square&color=38BDF8&labelColor=0F172A)](https://github.com/LazyAutomatar/feature-catalog-plugin/releases)
+[![Version](https://img.shields.io/github/v/tag/LazyAutomatar/feature-catalog-plugin?label=version&sort=semver&style=flat-square&color=38BDF8&labelColor=0F172A)](CHANGELOG.md)
 [![GitHub Stars](https://img.shields.io/github/stars/LazyAutomatar/feature-catalog-plugin?style=flat-square&color=FACC15&labelColor=0F172A)](https://github.com/LazyAutomatar/feature-catalog-plugin/stargazers)
 [![Runtime Dependencies: 0](https://img.shields.io/badge/runtime%20deps-0-38BDF8?style=flat-square&labelColor=0F172A)](#how-it-works)
 [![Platforms](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-64748B?style=flat-square&labelColor=0F172A)](#quick-start)
 [![MIT License](https://img.shields.io/badge/license-MIT-22C55E?style=flat-square&labelColor=0F172A)](LICENSE)
 
-[Quick Start](#quick-start) · [How It Works](#how-it-works) · [The 2 Skills](#the-2-skills) · [Catalog Discovery](#catalog-discovery) · [Templates](#starter-templates) · [License](#license)
+[Quick Start](#quick-start) · [How It Works](#how-it-works) · [The 2 Skills](#the-2-skills) · [Catalog Discovery](#catalog-discovery) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md)
 
 </div>
 
@@ -142,6 +142,9 @@ If no catalog exists yet, `/save-feature` automatically initializes `Features/CA
 
 </details>
 
-## License
+## Contributing, Security & License
 
-[MIT](LICENSE) © [Yash Nalawde](https://github.com/LazyAutomatar)
+- **Contributing:** See [CONTRIBUTING.md](CONTRIBUTING.md) and our [Code of Conduct](CODE_OF_CONDUCT.md).
+- **Security:** See [SECURITY.md](SECURITY.md) for secret-sanitization guarantees and vulnerability reporting.
+- **Changelog:** See [CHANGELOG.md](CHANGELOG.md) for release history.
+- **License:** [MIT](LICENSE) © [Yash Nalawde](https://github.com/LazyAutomatar)
