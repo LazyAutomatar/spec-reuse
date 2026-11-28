@@ -1,0 +1,17 @@
+{
+  "name": "spec-reuse-marketplace",
+  "owner": {
+    "name": "Yash Nalawde"
+  },
+  "description": "Official marketplace for spec-reuse — cross-repo reusable feature catalog and blueprint extractor for AI coding agents.",
+  "plugins": [
+    {
+      "name": "spec-reuse",
+      "description": "Universal reusable feature catalog, auto-router, and blueprint extractor (~150 tokens, zero dependencies).",
+      "source": {
+        "source": "github",
+        "repo": "LazyAutomatar/spec-reuse"
+      }
+    }
+  ]
+}

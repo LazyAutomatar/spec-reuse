@@ -6,9 +6,9 @@ labels: bug
 ---
 
 ## Environment
-- Antigravity Client: (IDE / Desktop 2.0 / `agy` CLI)
+- Agent / Harness: (Antigravity / Claude Code / Codex CLI / Cursor / Gemini CLI / Other)
 - OS: (Windows / macOS / Linux)
-- Plugin Version / Commit:
+- Version / Commit:
 
 ## Description
 A clear description of what happened vs. what you expected.

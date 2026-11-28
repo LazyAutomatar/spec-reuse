@@ -1,9 +1,18 @@
 {
-  "name": "agy-reuse",
+  "name": "spec-reuse",
+  "displayName": "spec-reuse",
+  "version": "1.1.0",
+  "description": "Universal reusable feature catalog, auto-router, and blueprint extractor (~150 tokens, zero dependencies). Stops coding agents from reinventing features across repositories.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Implement a feature from my Features/ catalog using /feature",
+    "Extract a reusable component from this repo into Features/ using /save-feature",
+    "Check if a Features/CATALOG.md exists or initialize one"
+  ],
   "author": {
     "name": "Yash Nalawde",
     "url": "https://github.com/LazyAutomatar"
   },
-  "homepage": "https://github.com/LazyAutomatar/agy-reuse",
-  "repository": "https://github.com/LazyAutomatar/agy-reuse"
+  "homepage": "https://github.com/LazyAutomatar/spec-reuse",
+  "repository": "https://github.com/LazyAutomatar/spec-reuse"
 }

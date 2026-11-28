@@ -1,11 +1,11 @@
 ---
 name: feature
-description: Implement or port standardized, reusable building-block features from a local Features catalog (Features/CATALOG.md, ../Features/CATALOG.md, .agents/features/CATALOG.md, or FEATURE_CATALOG_PATH) into any target application. Trigger AUTOMATICALLY when a task matches an entry in the user's feature catalog, or when the user invokes /feature.
+description: Implement or port standardized, reusable building-block features from a local Features catalog (Features/CATALOG.md, ../Features/CATALOG.md, .agents/features/CATALOG.md, or FEATURE_CATALOG_PATH) into any target application. Trigger AUTOMATICALLY when a task matches an entry in the user's feature catalog, or when the user invokes the feature skill (/feature or $feature).
 ---
 
-# `/feature` — Implement a Reusable Feature
+# `feature` — Implement a Reusable Feature
 
-Use this workflow when `/feature` is invoked or when a user request matches a reusable building block in their feature catalog.
+Use this workflow when the `feature` skill is invoked (e.g., `/feature` or `$feature`) or when a user request matches a reusable building block in their feature catalog.
 
 ## Step 1: Locate the Feature Catalog (Token-Efficient)
 
@@ -14,13 +14,13 @@ Resolve the catalog root in this order (stop at the first match):
 2. `./Features/CATALOG.md` or `./.agents/features/CATALOG.md` (inside the current workspace).
 3. `../Features/CATALOG.md` (sibling `Features/` repository in a multi-repo workspace).
 
-- If **no catalog exists yet**, tell the user and offer to initialize one using [CATALOG.template.md](./references/CATALOG.template.md) (or proceed with a standard implementation and save it afterward with `/save-feature`).
+- If **no catalog exists yet**, tell the user and offer to initialize one using [CATALOG.template.md](./references/CATALOG.template.md) (or proceed with a standard implementation and extract it afterward with `save-feature`).
 - Read `CATALOG.md` first to map the request to one or more Feature IDs and check recommended pairings.
-- Read **only** the matched `<id>/SPEC.md` and its `references/` files (use `quick_outline` or ranged `read_file` for large files). Never scan unrelated feature folders.
+- Read **only** the matched `<id>/SPEC.md` and its `references/` files (use outline or ranged file reads for large files). Never scan unrelated feature folders.
 
 ## Step 2: Inspect the Target Application (Minimal Parallel Reads)
 
-Inspect only what is needed in the target repository in a single parallel batch (`batch_search` + ranged `read_file`) to infer:
+Inspect only what is needed in the target repository in a single parallel batch (targeted code search + ranged file reads) to infer:
 - Project/package namespaces, language, and UI framework
 - App display name, repo URL (`git remote -v`), and current version
 - Exact integration points (DI/entry point, main shell/window, target views/services, CI/release files, test project)

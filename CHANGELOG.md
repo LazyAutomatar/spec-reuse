@@ -1,6 +1,18 @@
 # Changelog
 
-All notable changes to `agy-reuse` are documented in this file.
+All notable changes to `spec-reuse` are documented in this file.
+
+## [1.1.0] — 2026-11-28
+
+### Changed
+- **Universal Cross-Agent Expansion & Rebrand (`agy-reuse` → `spec-reuse`)**:
+  - Updated [`skills/feature/SKILL.md`](skills/feature/SKILL.md), [`skills/save-feature/SKILL.md`](skills/save-feature/SKILL.md), and [`rules/AGENTS.md`](rules/AGENTS.md) to remove harness-specific tool names and commands so workflows run identically across Google Antigravity, Claude Code, OpenAI Codex CLI, Cursor, Gemini CLI, and `npx skills`.
+  - Upgraded [`plugin.json`](plugin.json) with `displayName`, `version`, `description`, `logo`, and `suggestedPrompts` for Antigravity Marketplace discovery.
+
+### Added
+- **Multi-Harness Manifests**: [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json), [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json), and [`gemini-extension.json`](gemini-extension.json).
+- **Drop-In Rule Snippets**: [`templates/AGENTS.snippet.md`](templates/AGENTS.snippet.md) (Codex / `CLAUDE.md` / `AGENTS.md`) and [`templates/cursor-reuse.mdc`](templates/cursor-reuse.mdc) (Cursor).
+- **Starter Blueprint Examples**: [`examples/Features/CATALOG.md`](examples/Features/CATALOG.md) featuring `01-env-config-validator` and `02-release-preflight-check`.
 
 ## [1.0.0] — 2026-11-28
 

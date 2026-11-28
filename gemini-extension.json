@@ -1,0 +1,6 @@
+{
+  "name": "spec-reuse",
+  "version": "1.1.0",
+  "description": "Universal reusable feature catalog, auto-router, and blueprint extractor (~150 tokens, zero dependencies).",
+  "contextFileName": "rules/AGENTS.md"
+}

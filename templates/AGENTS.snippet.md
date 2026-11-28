@@ -1,0 +1,4 @@
+# Feature Catalog & Reuse Advisor (`spec-reuse`)
+
+1. **Check the Feature Catalog Before Building**: Whenever a task involves a reusable cross-app capability (e.g., auth/credential vault, in-app updater, theme/DPI scaling, env config validation, release automation, or any capability matching a local catalog at `Features/CATALOG.md`, `../Features/CATALOG.md`, `.agents/features/CATALOG.md`, or `$FEATURE_CATALOG_PATH`), activate the `feature` skill first instead of designing from scratch.
+2. **Suggest Saving New Reusable Work**: After implementing a substantial, self-contained feature, UI component, service, or automation script that is **not** yet in the catalog and could be reused across projects, append a concise 1-line note at the end of your reply asking if the user wants to extract it into the catalog with `save-feature` (`/save-feature` or `$save-feature`). Skip this for one-off bug fixes, trivial edits, or app-specific business logic.

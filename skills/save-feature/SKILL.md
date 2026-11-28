@@ -1,9 +1,9 @@
 ---
 name: save-feature
-description: Extract a newly built reusable feature, UI component, service, or automation script from the current workspace into a standardized Features/ catalog entry (SPEC.md + sanitized references/ + CATALOG.md). Use when the user invokes /save-feature or agrees to save a reusable implementation.
+description: Extract a newly built reusable feature, UI component, service, or automation script from the current workspace into a standardized Features/ catalog entry (SPEC.md + sanitized references/ + CATALOG.md). Use when the user invokes the save-feature skill (/save-feature or $save-feature) or agrees to save a reusable implementation.
 ---
 
-# `/save-feature` — Save a Reusable Feature to the Catalog
+# `save-feature` — Save a Reusable Feature to the Catalog
 
 Use this workflow to package a working, tested implementation from the current repository into a reusable catalog building block.
 
@@ -34,4 +34,4 @@ Add a new row to the routing table in `CATALOG.md` with the ID, folder, trigger 
 
 ## Step 5: Report
 
-Share clickable links to the new `SPEC.md`, `references/`, and updated `CATALOG.md`.
+Share clear links or paths to the new `SPEC.md`, `references/`, and updated `CATALOG.md`.

@@ -1,0 +1,21 @@
+{
+  "name": "spec-reuse",
+  "displayName": "spec-reuse",
+  "version": "1.1.0",
+  "description": "Universal reusable feature catalog, auto-router, and blueprint extractor (~150 tokens, zero dependencies). Stops coding agents from reinventing features across repositories.",
+  "author": {
+    "name": "Yash Nalawde",
+    "url": "https://github.com/LazyAutomatar"
+  },
+  "homepage": "https://github.com/LazyAutomatar/spec-reuse",
+  "repository": "https://github.com/LazyAutomatar/spec-reuse",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "feature-catalog",
+    "code-reuse",
+    "blueprints",
+    "spec-driven",
+    "agents-md"
+  ]
+}
